@@ -925,7 +925,7 @@
     "name": "Digital Interiors",
     "openAudio": false,
     "phone": "0466 984 041",
-    "postcode": "820",
+    "postcode": "0820",
     "primare": true,
     "rithum": false,
     "sim2": false,
@@ -934,5 +934,29 @@
     "victrola": false,
     "weAreRewind": false,
     "website": "https://northcoaststereo.com.au"
+  },
+  {
+    "active": "Y",
+    "address": "194 Liverpool Street",
+    "audioflow": false,
+    "country": "Australia",
+    "email": "info@quantumhifi.com.au",
+    "kanto": false,
+    "kantoMounts": false,
+    "klh": true,
+    "latitude": -42.8841431,
+    "longitude": 147.3242063,
+    "name": "Quantum Hifi",
+    "openAudio": false,
+    "phone": "(03) 6231 0088",
+    "postcode": "7000",
+    "primare": true,
+    "rithum": false,
+    "sim2": false,
+    "state": "TAS",
+    "suburb": "Hobart",
+    "victrola": false,
+    "weAreRewind": false,
+    "website": "https://www.quantumhifi.com.au/"
   }
 ]
