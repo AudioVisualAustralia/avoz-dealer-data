@@ -958,5 +958,29 @@
     "victrola": false,
     "weAreRewind": false,
     "website": "https://www.quantumhifi.com.au/"
+  },
+  {
+    "active": "Y",
+    "address": "4/15 Nathan Drive ",
+    "audioflow": true,
+    "country": "Australia",
+    "email": " digitaldave@ddavi.com.au",
+    "kanto": false,
+    "kantoMounts": false,
+    "klh": false,
+    "latitude": -37.6637,
+    "longitude": 144.9595,
+    "name": "Digital Daves Audio Visual Installations",
+    "openAudio": false,
+    "phone": "0414 233 242",
+    "postcode": "3061",
+    "primare": false,
+    "rithum": false,
+    "sim2": false,
+    "state": "VIC",
+    "suburb": "Campbellfield",
+    "victrola": false,
+    "weAreRewind": false,
+    "website": "https://ddavi.com.au/"
   }
 ]
